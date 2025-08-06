@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Static Site Generator",
+    "description": "A micro static site generator built with Node.js",
+    "url": "https://github.com/username/nanogen",
+    "technologies": ["Node.js", "EJS", "Markdown"]
+  },
+  {
+    "name": "Portfolio Website",
+    "description": "My personal portfolio showcasing projects and skills",
+    "url": "https://myportfolio.com",
+    "technologies": ["HTML", "CSS", "JavaScript"]
+  }
+]

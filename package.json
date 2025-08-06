@@ -1,0 +1,32 @@
+{
+  "name": "nanogen-static-site-generator",
+  "version": "1.0.0",
+  "description": "A micro static site generator built with Node.js",
+  "main": "scripts/build.js",
+  "scripts": {
+    "build": "node ./scripts/build.js",
+    "serve": "serve ./public",
+    "dev": "npm run build && npm run serve",
+    "watch": "chokidar 'src/**/*' -c 'npm run build'"
+  },
+  "keywords": [
+    "static-site-generator",
+    "nodejs",
+    "ejs",
+    "markdown"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "ejs": "^3.1.9",
+    "fs-extra": "^11.1.1",
+    "glob": "^10.3.3",
+    "marked": "^5.1.1",
+    "front-matter": "^4.0.2",
+    "chalk": "^4.1.2"
+  },
+  "devDependencies": {
+    "serve": "^14.2.0",
+    "chokidar-cli": "^3.0.0"
+  }
+}
